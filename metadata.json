@@ -1,0 +1,8 @@
+{
+  "name": "Guardian AI – Gemini Voice Agent (Build with Google Gemini)",
+  "description": "Cloud-connected AI security robot control platform for Guardian AI (Rakshak), enabling on-demand robot connectivity, remote motor control, real-time telemetry, emergency-stop protection, and secure Google Cloud integration, with support for camera monitoring, cloud image storage, and Gemini AI-powered security analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
